@@ -1,11 +1,11 @@
-# Vuln Bank – Application Security Assessment
+# 🛡️Vuln Bank – Application Security Assessment
 
 ![Security Assessment](https://img.shields.io/badge/Project-Application%20Security-blue)
 ![DAST](https://img.shields.io/badge/DAST-Manual%20Testing-orange)
 ![SAST](https://img.shields.io/badge/SAST-SonarQube-blue)
 ![SCA](https://img.shields.io/badge/SCA-Trivy-green)
 
-## 1. Project Overview
+## 1. Project Overview🎯
 
 This project documents a practical application security assessment of **Vuln Bank**, an intentionally vulnerable banking web application.
 
@@ -19,7 +19,7 @@ The assessment covers three major application security testing approaches:
 
 The application was deployed locally, and testing was performed in a controlled environment.
 
-## 2. Application Under Assessment
+## 2. Application Under Assessment🏦
 
 | Attribute | Details |
 |---|---|
@@ -30,7 +30,7 @@ The application was deployed locally, and testing was performed in a controlled 
 | Assessment Approach | Manual and Automated |
 | Testing Focus | Web Application Security |
 
-## 3. DAST – Dynamic Application Security Testing
+## 3. DAST – Dynamic Application Security Testing🔍
 
 Performed manual security testing against the running Vuln Bank application using HTTP request and response manipulation.
 
@@ -92,7 +92,7 @@ Performed manual security testing against the running Vuln Bank application usin
 
 - Tested an iframe-based XSS payload against the Vuln Bank application.
 
-## 4. OWASP Top 10:2025 – Coverage
+## 4. OWASP Top 10:2025 – Coverage🛡️
 
 The DAST findings were mapped to the relevant categories of the OWASP Top 10:2025.
 
@@ -109,7 +109,7 @@ The DAST findings were mapped to the relevant categories of the OWASP Top 10:202
 
 Reference: [OWASP Top 10:2025](https://owasp.org/Top10/2025/)
 
-## 5. SAST – Static Application Security Testing
+## 5. SAST – Static Application Security Testing💻
 
 Performed static source code analysis to identify potential security weaknesses in the application source code.
 
@@ -122,7 +122,7 @@ Assessment activities:
 - Review of code quality and security findings.
 - Documentation of analysis results.
 
-## 6. SCA – Software Composition Analysis
+## 6. SCA – Software Composition Analysis📦
 
 Performed software dependency and component security assessment to identify known vulnerabilities in application dependencies.
 
@@ -135,7 +135,7 @@ Assessment activities:
 - Review of known vulnerabilities in dependencies.
 - Documentation of scan results.
 
-## 7. Tools and Technologies
+## 7. Tools and Technologies🧰
 
 | Category | Tools |
 |---|---|
@@ -147,7 +147,7 @@ Assessment activities:
 | Testing Environment | Docker |
 | Manual Testing | Browser Developer Tools |
 
-## 8. Assessment Reports and Evidence
+## 8. Assessment Reports and Evidence📑
 
 This repository contains supporting documentation and evidence collected during the security assessment.
 
@@ -158,7 +158,7 @@ The documentation includes:
 - SonarQube analysis reports.
 - Trivy dependency scanning reports.
 
-## 9. Project Objectives
+## 9. Project Objectives🎓
 
 - Gain practical experience in application security testing.
 - Understand common web application vulnerabilities.
@@ -169,7 +169,7 @@ The documentation includes:
 - Document findings and security testing evidence.
 - Strengthen secure software development practices.
 
-## 10. Disclaimer
+## 10. Disclaimer⚠️ 
 
 This project is intended strictly for educational and security research purposes.
 

@@ -1,5 +1,5 @@
 
-# JWT Security Assessment
+# JWT Security Assessment🔑⚠️
 
 ## 1. Vulnerability Summary
 Multiple JWT implementation and validation weaknesses were identified during security testing of the Vuln Bank application. The findings include improper token validation, claim manipulation, token exposure through URL parameters, and privilege escalation.
@@ -33,10 +33,14 @@ Multiple JWT implementation and validation weaknesses were identified during sec
 **Security Impact:** An attacker who can forge a valid token may obtain unauthorized administrative privileges.
 
 **Evidence:**
+**Token modification:**
+
+![JWT Token Claim Manipulation](jwt-token-claim-manipulation.png)
+
+**HTTP request/response:**
 
 ![JWT Claim Manipulation](jwt-claim-manipulation.png)
 
-![JWT Token Claim Manipulation](jwt-token-claim-manipulation.png)
 
 ### 2.4 Vertical Privilege Escalation
 
@@ -46,11 +50,14 @@ Multiple JWT implementation and validation weaknesses were identified during sec
 
 **Evidence:**
 
-![Vertical Privilege Escalation](jwt-vertical-privilege-escalation-case.png)
-
+**Accessing secure admin api endpoint with normal user token - Before modification**
 ![Privilege Escalation Normal Case](jwt-privilege-escalation-normal-case.png)
 
-### 2.5 Unauthorized Access to Secure Admin API
+**Accessing secure admin api endpoint with normal user token - After modification**
+![Vertical Privilege Escalation](jwt-vertical-privilege-escalation-case.png)
+
+
+### 2.5 Unauthorized Access to Secure loan approval Admin API
 
 **Affected Endpoint:** `/sup3r_s3cr3t_admin`
 
@@ -59,9 +66,12 @@ Multiple JWT implementation and validation weaknesses were identified during sec
 **Security Impact:** Unauthorized users may access restricted administrative functionality.
 
 **Evidence:**
+**Unauthorized with actual user token:**
 
 ![Normal User Access](jwt-secure-api-normal-user-access.png)
 
+
+**Modified token with error message as loan id is incorrect**
 ![Modified Normal User Token](jwt-secure-api-modified-normal-user-token1.png)
 
 ### 2.6 Loan Approval Authorization Bypass
@@ -74,8 +84,10 @@ Multiple JWT implementation and validation weaknesses were identified during sec
 
 **Evidence:**
 
+**Brute force loan id:**
 ![Modified Token Loan Testing](<jwt-secure-api-modified-normal-user-token2(loan id bruteforce).png>)
 
+**Successfully got access to secure endpoint**
 ![Loan Approval Access](<jwt-secure-api-modified-normal-user-token3(accessable).png>)
 
 ## 3. Security Impact

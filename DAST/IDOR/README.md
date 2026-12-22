@@ -15,7 +15,7 @@ An Insecure Direct Object Reference (IDOR) vulnerability was identified in the a
 
 **Evidence:**
 
-![IDOR - Access to Another User's Transactions](idor-account-transaction-access.png)
+![IDOR - Access to Another User's Transactions](idor-evidence-1.png)
 
 ### 2.2 Missing Authentication Validation
 
@@ -25,7 +25,7 @@ An Insecure Direct Object Reference (IDOR) vulnerability was identified in the a
 
 **Evidence:**
 
-![IDOR - Access Without Authentication](idor-without-authentication.png)
+![IDOR - Access Without Authentication](idor-evidence-2.png)
 
 ### 2.3 Acceptance of Undefined Account Numbers
 
@@ -35,7 +35,7 @@ An Insecure Direct Object Reference (IDOR) vulnerability was identified in the a
 
 **Evidence:**
 
-![IDOR - Undefined Account Number](idor-undefined-account-number.png)
+![IDOR - Undefined Account Number](idor-evidence-3.png)
 
 ## 3. Overall Security Impact
 

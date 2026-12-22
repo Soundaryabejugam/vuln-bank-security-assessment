@@ -1,0 +1,155 @@
+
+Report Summary
+
+┌──────────────────┬──────┬─────────────────┐
+│      Target      │ Type │ Vulnerabilities │
+├──────────────────┼──────┼─────────────────┤
+│ requirements.txt │ pip  │       34        │
+└──────────────────┴──────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+requirements.txt (pip)
+======================
+Total: 34 (UNKNOWN: 0, LOW: 3, MEDIUM: 21, HIGH: 9, CRITICAL: 1)
+
+┌───────────────┬─────────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+│    Library    │    Vulnerability    │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+├───────────────┼─────────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ flask         │ CVE-2023-30861      │ HIGH     │ fixed  │ 2.0.1             │ 2.3.2, 2.2.5  │ flask: Possible disclosure of permanent session cookie due   │
+│               │                     │          │        │                   │               │ to missing Vary: Cookie...                                   │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2023-30861                   │
+│               ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-27205      │ LOW      │        │                   │ 3.1.3         │ flask: Flask: Information disclosure via improper caching of │
+│               │                     │          │        │                   │               │ session data                                                 │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-27205                   │
+├───────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ flask-cors    │ CVE-2024-6221       │ HIGH     │        │ 4.0.0             │ 4.0.2         │ A vulnerability in corydolphin/flask-cors version 4.0.1      │
+│               │                     │          │        │                   │               │ allows the `Ac ...                                           │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-6221                    │
+│               ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-1681       │ MEDIUM   │        │                   │ 4.0.1         │ corydolphin/flask-cors is vulnerable to log injection when   │
+│               │                     │          │        │                   │               │ the log lev ...                                              │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-1681                    │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-6839       │          │        │                   │ 6.0.0         │ corydolphin/flask-cors version 4.0.1 contains an improper    │
+│               │                     │          │        │                   │               │ regex path m ...                                             │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-6839                    │
+│               ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-6844       │          │        │                   │               │ A vulnerability in corydolphin/flask-cors version 4.0.1      │
+│               │                     │          │        │                   │               │ allows for inc ...                                           │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-6844                    │
+│               ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-6866       │          │        │                   │               │ corydolphin/flask-cors version 4.01 contains a vulnerability │
+│               │                     │          │        │                   │               │ where the ...                                                │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-6866                    │
+├───────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ pyjwt         │ CVE-2026-102268     │ CRITICAL │        │ 2.4.0             │ 2.14.0        │ pyjwt: PyJWT: Authentication bypass via improper public key  │
+│               │                     │          │        │                   │               │ validation                                                   │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102268                  │
+│               ├─────────────────────┼──────────┤        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102267     │ HIGH     │        │                   │               │ pyjwt: pyjwt: Verification key substitution via unvalidated  │
+│               │                     │          │        │                   │               │ JWKS redirects                                               │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102267                  │
+│               ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102271     │          │        │                   │               │ pyjwt: PyJWT: Authentication bypass via acceptance of DER    │
+│               │                     │          │        │                   │               │ public keys as HMAC...                                       │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102271                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-32597      │          │        │                   │ 2.12.0        │ pyjwt: PyJWT accepts unknown `crit` header extensions (RFC   │
+│               │                     │          │        │                   │               │ 7515 §4.1.11 MUST violation)...                              │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-32597                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-48526      │          │        │                   │ 2.13.0        │ python-pyjwt: PyJWT: Authentication bypass due to forged     │
+│               │                     │          │        │                   │               │ JSON Web Tokens                                              │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-48526                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ GHSA-pxh4-856f-4h89 │          │        │                   │ 2.14.0        │ PyJWT: HS256/384/512 verify accepts empty HMAC key via oct   │
+│               │                     │          │        │                   │               │ JWK (PyJWK/PyJWKClient) enabling...                          │
+│               │                     │          │        │                   │               │ https://github.com/advisories/GHSA-pxh4-856f-4h89            │
+│               ├─────────────────────┼──────────┤        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-101917     │ MEDIUM   │        │                   │               │ pyjwt: PyJWT: Denial of Service via outbound request         │
+│               │                     │          │        │                   │               │ amplification on unknown key...                              │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-101917                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-101918     │          │        │                   │ 2.15.0        │ pyjwt: PyJWT: Denial of Service via deeply nested JSON token │
+│               │                     │          │        │                   │               │ payload                                                      │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-101918                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102269     │          │        │                   │ 2.14.0        │ pyjwt: PyJWT: Token revocation bypass via non-canonical      │
+│               │                     │          │        │                   │               │ signature decoding                                           │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102269                  │
+│               ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102270     │          │        │                   │               │ pyjwt: pyjwt: Denial of Service via regular expression       │
+│               │                     │          │        │                   │               │ backtracking in is_pem_format                                │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102270                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102275     │          │        │                   │ 2.15.0        │ pyjwt: PyJWT: Token verification bypass via mismatched OKP   │
+│               │                     │          │        │                   │               │ key components                                               │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102275                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-48522      │          │        │                   │ 2.13.0        │ python-pyjwt: PyJWT: Server-Side Request Forgery (SSRF) via  │
+│               │                     │          │        │                   │               │ uncontrolled URL fetching in PyJWKClient...                  │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-48522                   │
+│               ├─────────────────────┼──────────┤        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-48524      │ LOW      │        │                   │               │ python-pyjwt: PyJWT: Denial of Service via unverified JSON   │
+│               │                     │          │        │                   │               │ Web Token key IDs...                                         │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-48524                   │
+├───────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ python-dotenv │ CVE-2026-28684      │ MEDIUM   │        │ 1.0.0             │ 1.2.2         │ python-dotenv: python-dotenv: Arbitrary file overwrite via   │
+│               │                     │          │        │                   │               │ symbolic link following                                      │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-28684                   │
+├───────────────┼─────────────────────┤          │        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ requests      │ CVE-2024-35195      │          │        │ 2.31.0            │ 2.32.0        │ requests: subsequent requests to the same host ignore cert   │
+│               │                     │          │        │                   │               │ verification                                                 │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-35195                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-47081      │          │        │                   │ 2.32.4        │ requests: Requests vulnerable to .netrc credentials leak via │
+│               │                     │          │        │                   │               │ malicious URLs                                               │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-47081                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-25645      │          │        │                   │ 2.33.0        │ requests: Requests: Security bypass due to predictable       │
+│               │                     │          │        │                   │               │ temporary file creation                                      │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-25645                   │
+├───────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ werkzeug      │ CVE-2023-25577      │ HIGH     │        │ 2.0.1             │ 2.2.3         │ python-werkzeug: high resource usage when parsing multipart  │
+│               │                     │          │        │                   │               │ form data with many fields...                                │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2023-25577                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-34069      │          │        │                   │ 3.0.3         │ python-werkzeug: user may execute code on a developer's      │
+│               │                     │          │        │                   │               │ machine                                                      │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-34069                   │
+│               ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2023-46136      │ MEDIUM   │        │                   │ 3.0.1, 2.3.8  │ python-werkzeug: high resource consumption leading to denial │
+│               │                     │          │        │                   │               │ of service                                                   │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2023-46136                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-49766      │          │        │                   │ 3.0.6         │ werkzeug: python-werkzeug: Werkzeug safe_join not safe on    │
+│               │                     │          │        │                   │               │ Windows                                                      │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-49766                   │
+│               ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│               │ CVE-2024-49767      │          │        │                   │               │ werkzeug: python-werkzeug: Werkzeug possible resource        │
+│               │                     │          │        │                   │               │ exhaustion when parsing file data in forms...                │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-49767                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2025-66221      │          │        │                   │ 3.1.4         │ Werkzeug: Werkzeug: Denial of service via Windows device     │
+│               │                     │          │        │                   │               │ names in path segments...                                    │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2025-66221                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-102598     │          │        │                   │ 3.1.9         │ werkzeug: werkzeug: Denial of Service via safe_join()        │
+│               │                     │          │        │                   │               │ Windows special device paths                                 │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-102598                  │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-21860      │          │        │                   │ 3.1.5         │ Werkzeug safe_join() allows Windows special device names     │
+│               │                     │          │        │                   │               │ with compound extensions                                     │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-21860                   │
+│               ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2026-27199      │          │        │                   │ 3.1.6         │ Werkzeug safe_join() allows Windows special device names     │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-27199                   │
+│               ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│               │ CVE-2023-23934      │ LOW      │        │                   │ 2.2.3         │ python-werkzeug: cookie prefixed with = can shadow           │
+│               │                     │          │        │                   │               │ unprefixed cookie                                            │
+│               │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2023-23934                   │
+└───────────────┴─────────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘

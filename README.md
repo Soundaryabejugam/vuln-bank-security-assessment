@@ -91,9 +91,6 @@ Performed manual security testing against the running Vuln Bank application usin
 ### Additional XSS Testing
 
 - Tested an iframe-based XSS payload against the Vuln Bank application.
-- Also performed a separate stored XSS demonstration against `testasp.vulnweb.com` through the registration and login workflow.
-
-**Note:** The `testasp.vulnweb.com` exercise is a separate external lab demonstration and is not included as a confirmed Vuln Bank vulnerability.
 
 ## 4. OWASP Top 10:2025 – Coverage
 
@@ -142,8 +139,7 @@ Assessment activities:
 
 | Category | Tools |
 |---|---|
-| DAST | Burp Suite |
-| DAST | OWASP ZAP |
+| DAST | Burp Suite, OWASP ZAP |
 | Out-of-Band Testing | Interactsh |
 | SAST | SonarQube |
 | SCA | Trivy |

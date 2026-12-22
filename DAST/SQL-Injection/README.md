@@ -30,8 +30,10 @@ Multiple SQL Injection techniques were identified during security testing of the
 
 **Evidence:**
 **Second-order SQL injection** was observed when stored password input affected a subsequent SQL query. The crafted input altered the query structure, causing the password condition to be treated as blank.
+
 **At Register:**
 ![Second-Order SQL Injection at register](sqli-second-order_part1.png)
+
 
 **At Login:**
 ![Second-Order SQL Injectionat login](sqli-second-order_part2.png)

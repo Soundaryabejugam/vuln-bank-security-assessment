@@ -23,9 +23,11 @@ Vary: Origin
 ## 3. Evidence
 
 **Request**
+
 ![CORS Origin Reflection](cors-origin-reflection-req.png)
 
 **Response**
+
 ![CORS Origin Reflection](cors-origin-reflection-res.png)
 
 ## 4. Recommendations

@@ -1,5 +1,5 @@
 
-# SQL Injection
+# SQL Injection💉
 
 ## 1. Vulnerability Summary
 Multiple SQL Injection techniques were identified during security testing of the Vuln Bank application.

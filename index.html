@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vuln Bank - Automated DAST Reports</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f7fa;
+            color: #222;
+        }
+        h1 { color: #17365d; }
+        h2 { color: #24527a; margin-top: 30px; }
+        .report {
+            background: white;
+            padding: 18px;
+            margin: 12px 0;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        a {
+            color: #0969da;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <h1>Vuln Bank - Automated DAST Reports</h1>
+    <p>Automated security testing reports generated during the Vuln Bank application assessment.</p>
+
+    <h2>OWASP ZAP</h2>
+
+    <div class="report">
+        <a href="DAST/Automated-Scans/Vuln bank ZAP Active scan/Vuln bank Active scan using ZAP.html">
+            OWASP ZAP - Active Scan Report
+        </a>
+    </div>
+
+    <div class="report">
+        <a href="DAST/Automated-Scans/Vuln bank ZAP AJAX Spider/Vuln bank AJAX Spider using ZAP.html">
+            OWASP ZAP - AJAX Spider Report
+        </a>
+    </div>
+
+    <h2>Burp Suite Professional</h2>
+
+    <div class="report">
+        <a href="DAST/Automated-Scans/Vuln bank Crawl and audit using BurpSuite.html">
+            Burp Suite - Crawl and Audit Report
+        </a>
+    </div>
+
+</body>
+</html>

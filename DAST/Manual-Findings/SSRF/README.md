@@ -47,6 +47,7 @@ http://172.30.187.100/static/uploads/519872_secret
 ### 2.2 Out-of-Band SSRF Using Interactsh
 
 ![Retrieved Internal Resource](ssrf-internal-resource-access.png)
+
 **Affected Functionality:** File Upload from URL
 
 **Finding:** Interactsh was used to verify server-side outbound requests.

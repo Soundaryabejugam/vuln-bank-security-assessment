@@ -85,7 +85,7 @@ Performed manual security testing against the running Vuln Bank application usin
 - Tested access to loan approval functionality through token manipulation.
 
 **10. XSS Testing**
-- Tested an iframe-based XSS payload against the Vuln Bank apapplication
+- Tested an iframe-based XSS payload against the Vuln Bank application
 ## 4. OWASP Top 10:2025 – Coverage🛡️
 
 The DAST findings were mapped to the relevant categories of the OWASP Top 10:2025.
